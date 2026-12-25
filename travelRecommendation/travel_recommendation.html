@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Travel Recommendation</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('images/home-background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            background-color: white;
+            padding: 18px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333333;
+            font-weight: bold;
+        }
+
+        .search-container {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .search-container input {
+            padding: 10px;
+            width: 220px;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #087f5b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #065f46;
+        }
+
+        .home-content {
+            padding: 80px 40px;
+            background-color: rgba(0, 0, 0, 0.55);
+            min-height: 400px;
+        }
+
+        .home-content h1 {
+            font-size: 50px;
+            max-width: 600px;
+        }
+
+        .home-content p {
+            font-size: 20px;
+            line-height: 1.6;
+            max-width: 650px;
+        }
+
+        #results {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            padding: 30px;
+            background-color: rgba(0, 0, 0, 0.75);
+        }
+
+        .result-card {
+            background-color: white;
+            color: #333333;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .result-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .result-card h2 {
+            padding: 0 15px;
+            color: #087f5b;
+        }
+
+        .result-card p {
+            padding: 0 15px 15px;
+            line-height: 1.5;
+        }
+
+        #message {
+            text-align: center;
+            font-size: 18px;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.75);
+        }
+
+        @media (max-width: 650px) {
+            nav {
+                flex-direction: column;
+            }
+
+            .search-container {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            #results {
+                grid-template-columns: 1fr;
+            }
+
+            .home-content h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+
+        <a href="travel_recommendation.html">Home</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="contact.html">Contact Us</a>
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Enter beach, temple, or country"
+            >
+
+            <button onclick="searchDestination()">Search</button>
+
+            <button onclick="clearResults()">Reset</button>
+
+        </div>
+
+    </nav>
+
+    <div class="home-content">
+
+        <h1>EXPLORE THE WORLD WITH US</h1>
+
+        <p>
+            Welcome to Travel Recommendation!
+
+            Discover beautiful beaches, historical temples,
+            and amazing countries around the world.
+
+            We help you find exciting destinations and plan
+            unforgettable journeys.
+
+            Start exploring today and find your next adventure!
+        </p>
+
+    </div>
+
+    <div id="message"></div>
+
+    <div id="results"></div>
+
+    <script src="travel_recommendation.js"></script>
+
+</body>
+
+</html>

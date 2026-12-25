@@ -1,0 +1,40 @@
+{
+    "beaches": [
+        {
+            "name": "Ngapali Beach",
+            "imageUrl": "images/beach1.jpg",
+            "description": "Ngapali Beach is a beautiful beach in Myanmar. It is famous for its white sand, clear blue water, and peaceful atmosphere. Visitors can enjoy swimming, relaxing, and watching beautiful sunsets."
+        },
+        {
+            "name": "Cox's Bazar",
+            "imageUrl": "images/beach2.jpg",
+            "description": "Cox's Bazar is a popular beach destination in Bangladesh. It is known for its long sandy coastline, beautiful ocean views, and relaxing atmosphere."
+        }
+    ],
+
+    "temples": [
+        {
+            "name": "Shwedagon Pagoda",
+            "imageUrl": "images/temple1.jpg",
+            "description": "Shwedagon Pagoda is a famous golden Buddhist pagoda in Yangon, Myanmar. It is an important religious and cultural landmark visited by people from around the world."
+        },
+        {
+            "name": "Angkor Wat",
+            "imageUrl": "images/temple2.jpg",
+            "description": "Angkor Wat is a famous temple complex in Cambodia. It is known for its impressive architecture, historical importance, and beautiful stone carvings."
+        }
+    ],
+
+    "countries": [
+        {
+            "name": "Japan",
+            "imageUrl": "images/country1.jpg",
+            "description": "Japan is an island country in East Asia. It is famous for its modern cities, traditional culture, beautiful mountains, and delicious food."
+        },
+        {
+            "name": "Thailand",
+            "imageUrl": "images/country2.jpg",
+            "description": "Thailand is a popular travel destination in Southeast Asia. It is known for its beautiful beaches, temples, friendly people, and delicious food."
+        }
+    ]
+}

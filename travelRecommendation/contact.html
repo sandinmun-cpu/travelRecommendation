@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Travel Recommendation</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('images/home-background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            min-height: 100vh;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            background-color: white;
+            padding: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333333;
+            font-weight: bold;
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 60px auto;
+            padding: 35px;
+            background-color: rgba(0, 0, 0, 0.75);
+            border-radius: 10px;
+        }
+
+        .contact-content h1 {
+            text-align: center;
+            font-size: 35px;
+        }
+
+        .contact-content p {
+            text-align: center;
+            font-size: 17px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        button {
+            padding: 12px;
+            background-color: #087f5b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #065f46;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="travel_recommendation.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="contact-content">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            Have a question or need travel advice?
+            We would love to hear from you.
+            Please fill out the form below.
+        </p>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Write your message here"
+                required
+            ></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            alert("Thank you for contacting us!");
+
+            document.getElementById("contactForm").reset();
+        });
+    </script>
+
+</body>
+</html>
