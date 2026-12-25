@@ -1,6 +1,9 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us - Travel Recommendation</title>
 
     <style>
@@ -37,12 +40,11 @@
             border-radius: 10px;
         }
 
-        .contact-content h1 {
+        h1, h2 {
             text-align: center;
-            font-size: 35px;
         }
 
-        .contact-content p {
+        p {
             text-align: center;
             font-size: 17px;
         }
@@ -50,7 +52,11 @@
         form {
             display: flex;
             flex-direction: column;
-            gap: 15px;
+            gap: 12px;
+        }
+
+        label {
+            font-weight: bold;
         }
 
         input, textarea {
@@ -99,43 +105,42 @@
             Please fill out the form below.
         </p>
 
-        <form id="contactForm">
+        <h2>Our Contact Information</h2>
 
-            <input
-                type="text"
-                id="name"
-                placeholder="Enter your name"
-                required
-            >
+        <p>Email: travelrecommendation@example.com</p>
+        <p>Location: Yangon, Myanmar</p>
 
-            <input
-                type="email"
-                id="email"
-                placeholder="Enter your email"
-                required
-            >
+        <h2>Send Us a Message</h2>
 
-            <textarea
-                id="message"
-                placeholder="Write your message here"
-                required
-            ></textarea>
+        <form action="mailto:YOUR-REAL-EMAIL@example.com"
+              method="post"
+              enctype="text/plain">
 
-            <button type="submit">Submit</button>
+            <label for="name">Name:</label>
+            <input type="text"
+                   id="name"
+                   name="Name"
+                   placeholder="Enter your name"
+                   required>
+
+            <label for="email">Email:</label>
+            <input type="email"
+                   id="email"
+                   name="Email"
+                   placeholder="Enter your email"
+                   required>
+
+            <label for="message">Message:</label>
+            <textarea id="message"
+                      name="Message"
+                      placeholder="Write your message here"
+                      required></textarea>
+
+            <button type="submit">Send Message</button>
 
         </form>
 
     </div>
-
-    <script>
-        document.getElementById("contactForm").addEventListener("submit", function(event) {
-            event.preventDefault();
-
-            alert("Thank you for contacting us!");
-
-            document.getElementById("contactForm").reset();
-        });
-    </script>
 
 </body>
 </html>
